@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Meu Amor 💖</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Arial', sans-serif;
+}
+
+body{
+    background:#f7cfd8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+/* Fundo rosa */
+
+.fundo{
+    width:100%;
+    height:100vh;
+    background:linear-gradient(90deg,#f7cfd8 15%,#ff6fa5 50%,#f7cfd8 85%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Folha */
+
+.folha{
+    width:320px;
+    min-height:650px;
+    background:
+    repeating-linear-gradient(
+        white,
+        white 24px,
+        #f3d6df 25px
+    );
+    position:relative;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+    animation:aparecer 1s ease;
+}
+
+/* Linha lateral */
+
+.folha::before{
+    content:"";
+    position:absolute;
+    left:45px;
+    top:0;
+    width:2px;
+    height:100%;
+    background:#f5a6bd;
+}
+
+/* Furinhos */
+
+.buraco{
+    width:15px;
+    height:15px;
+    background:#ff7da7;
+    border-radius:50%;
+    position:absolute;
+    left:12px;
+}
+
+.b1{ top:70px; }
+.b2{ top:260px; }
+.b3{ top:500px; }
+
+/* Título */
+
+h1{
+    text-align:center;
+    margin-bottom:40px;
+    color:#ff4f81;
+    letter-spacing:4px;
+    font-size:38px;
+}
+
+h1 span{
+    background:white;
+    padding:2px 6px;
+    margin:2px;
+    display:inline-block;
+    transform:rotate(calc(-5deg + 10deg * var(--r)));
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Texto */
+
+.texto{
+    margin-left:35px;
+    color:#666;
+    line-height:2;
+    font-size:18px;
+    min-height:180px;
+}
+
+/* Coração girando */
+
+.coracao{
+    position:absolute;
+    font-size:40px;
+    color:#ff4f81;
+    top:230px;
+    left:140px;
+    animation:girar 4s infinite linear;
+}
+
+@keyframes girar{
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* Botões */
+
+.botoes{
+    margin-top:80px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    align-items:center;
+}
+
+.botao{
+    background:#ff4f81;
+    color:white;
+    text-decoration:none;
+    padding:14px 25px;
+    border-radius:50px;
+    width:200px;
+    text-align:center;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.botao:hover{
+    background:#ff1f62;
+    transform:scale(1.05);
+}
+
+/* Animação */
+
+@keyframes aparecer{
+    from{
+        transform:translateY(50px);
+        opacity:0;
+    }
+
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="fundo">
+
+    <div class="folha">
+
+        <!-- Furinhos -->
+        <div class="buraco b1"></div>
+        <div class="buraco b2"></div>
+        <div class="buraco b3"></div>
+
+        <!-- Título -->
+        <h1>
+            <span style="--r:1;">O</span>
+            <span style="--r:2;">i</span>
+            <span style="--r:3;"> </span>
+            <span style="--r:4;">A</span>
+            <span style="--r:5;">m</span>
+            <span style="--r:6;">o</span>
+            <span style="--r:7;">r</span>
+            <span style="--r:8;">❤️</span>
+        </h1>
+
+        <!-- Texto -->
+        <div class="texto">
+
+            Queria fazer algo especial pra você...<br><br>
+
+            Porque você é a melhor parte dos meus dias,
+            o sorriso mais bonito da minha vida
+            e a pessoa que eu quero ter sempre comigo 💖
+
+        </div>
+
+        <!-- Coração -->
+        <div class="coracao">
+            💕
+        </div>
+
+        <!-- Botões -->
+        <div class="botoes">
+
+            <!-- Página da música -->
+            <a href="https://www.youtube.com/watch?v=zsy5DuIp1aE" class="botao">
+                💕 0:37-0:50
+            </a>
+
+            <!-- Página das fotos -->
+            <a href="fotos.html" class="botao">
+                 📸
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
